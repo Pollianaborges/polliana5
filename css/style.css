@@ -1,0 +1,136 @@
+.input1{
+    width: 4%;
+}
+.lupa{
+    width: 4%;
+}
+li{
+    display: inline-block;
+    margin-left: 5%;
+}
+.d1{
+    margin-top: 10px;
+}
+.s1{
+    background: #22C1C3;
+    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
+.s2{
+    background-color:#22C1C3;
+    border-top: 4px solid  rgba(253, 187, 45, 1);
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+}
+.logo{
+    border-radius: 50%;
+}
+.s3{
+    background:rgb(238, 210, 148);
+    padding-left: 35%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+}
+.psicologa{
+    border-radius: 20%;
+    border: 4px solid black;
+}
+.s4{
+    background: #88ebec;
+    padding-bottom: 20px;
+    border-bottom:4px solid  rgba(253, 187, 45, 1)
+}
+h1{
+    padding-bottom: 1%;
+    padding-top: 1%;
+    color: black;
+    font-weight: 600;
+}
+h2{
+    padding-bottom: 1%;
+    padding-top: 1%; 
+
+}
+button{
+    background-color: bisque;
+    border-radius: 20%;
+
+}
+a{
+    color:black;
+}
+.s5{
+    background:rgb(238, 210, 148);
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+    
+}
+.s5 div{
+    border-radius: 20%;
+    border: 4px solid black;
+}
+.s5 img{
+    margin-left: 5%;
+    border-radius: 20px;
+}
+.atendimentod1{
+    margin-left: 4%;
+}
+.s6{
+    background: #88ebec;
+    padding-bottom: 20px;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+}
+.s6 h3{
+    padding-bottom: 1%;
+    padding-top: 1%;
+    color: black;
+    font-weight: 600;
+}
+.s6 h4{
+    padding-bottom: 1%;
+    padding-top: 1%; 
+    text-align: justify;
+}
+.s7{
+    background: #22C1C3;
+    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
+.empresa1{
+    background:rgb(238, 210, 148);
+    padding-top: 3%;
+    padding-bottom: 3%;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+}
+.empresa1 img{
+    padding-bottom: 3%;
+    padding-top: 3%;
+}
+.servico1 img{
+    height: 200px;
+    padding-bottom: 20px;
+    border-bottom:4px solid  rgba(253, 187, 45, 1);
+}
+.servico1{
+    background-color: rgb(238, 210, 148);
+    font-size: 20px;
+}
+.portifolio1{
+    background-color: rgb(238, 210, 148);
+    font-size: 20px;
+}
+span{
+    color: red;
+}
+.faleconosco1{
+    background-color: rgb(238, 210, 148);
+    font-size: 20px;
+}
+button{
+    margin-left: 12%;
+    margin-top: 2%;
+}
